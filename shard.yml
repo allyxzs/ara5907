@@ -1,0 +1,10 @@
+name: ara5907
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Planting & Harvests Chronicler — Diary of planting, germination and harvest (ARA 5907, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5907:
+    main: src/main.cr
